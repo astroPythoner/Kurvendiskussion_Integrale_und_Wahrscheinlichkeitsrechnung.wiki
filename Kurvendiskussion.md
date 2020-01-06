@@ -1,5 +1,3 @@
-# Kurvendiskussion
-
 ## Ausführen
 ```
 python3 Main_Frame.py
