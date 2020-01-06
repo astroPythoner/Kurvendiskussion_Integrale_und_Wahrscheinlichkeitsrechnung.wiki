@@ -10,6 +10,7 @@ python3 Main_Frame.py
 ***
 
 # Funktionsweise
+## Eingene Funktion
 Gebe oben in das Eingabefeld eine Funktion ein.
 
 Hochzahlen werden dabei mit einem ' geschrieben. Kommazahlen werden mit einem Punkt geschrieben. Auch Konstanten wie pi oder e können benutz werden. sin, cos, tan, ... Funktionen sind auch möglich. Für Logarithmen schreibe log(wert,basis) oder den ln() oder den Zehnerlogarithmus log10().
@@ -29,6 +30,18 @@ Ansonsten kannst du dir jetzt die Funktion als Graph anschauen. Verschiebe dazu 
 Mit Klicken auf die einzelnen Menüpunkte kannst du die Rechnungen zu den jeweiligen Themen sehen.
 
 Beim Graph kannst du am rechten Rand mit Klicken auf die Kästchen auch die Ableitung, Stammfunktion, Tangente, Normale oder das Integral im Graph mit anzeigen.
+
+## Zufällige Funktion
+Klicke auf 'zufällige Funktion'. Dann erscheint im Eingabefeld ein Funktion, die du dann übernehmen kannst.
+
+Direkt neben dem Knopf ist ein weiterer Knopf mit dem du den Zufallsgenerator einstellen kannst. Du kannst die verschieden Funktionstypen, wie Polynomfunktion, Wurzelfunktion, Exponentialfunktion, ... mit dem Hacken zum Zufallsgenerator hinzufügen oder entfernen. Dazwischen findest du weitere Einstellungsmöglichkeiten zu den Funktionstypen. Da bisher nur Polynomfunktionen unterstützt werden sind bisher auch nur hier Einstellungen zu finden. Du kannst einstellen, das alle Nullstellen Ganzzahlen und somit einfach zu erraten sind und wie hoch bzw. tief diese Nullstellen sein dürfen. Darunter kannst du auswählen wie hoch der höchste Exponent sein soll.
+
+Beispiele für unterschiedliche Funktionstypen:
+* Polynomfunktion: x'3 + 3x'2 + 4x + 12
+* Wurzelfunktion: 3 * x'(1/3)
+* Exponentialfunktion: 5'x
+* Logarithmische Funktion: log(2,5x)
+* Trigonometrische Funktion: cos(x)
 
 ***
 
