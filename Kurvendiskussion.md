@@ -29,7 +29,18 @@ Ansonsten kannst du dir jetzt die Funktion als Graph anschauen. Verschiebe dazu 
 
 Mit Klicken auf die einzelnen Menüpunkte kannst du die Rechnungen zu den jeweiligen Themen sehen.
 
-Beim Graph kannst du am rechten Rand mit Klicken auf die Kästchen auch die Ableitung, Stammfunktion, Tangente, Normale oder das Integral im Graph mit anzeigen.
+Beim Graph kannst du am rechten Rand mit Klicken auf die Kästchen auch die Ableitung, Stammfunktion, Tangente, Normale oder das Integral im Graph mit anzeigen. Die berechneten Punkte der Funktion sind dort auch nochmal aufgelistet.
+
+Bestandteile der Kurvendiskussion:
+* Schnittpunkt Y Achse (Sy)
+* Nullstellen (Nst1, Nst2, ...)
+* Globales Verhalten (lim x->∞)
+* Normale/Tangente (n(x), t(x))
+* Ableitung (f'(x), f''(x), f'''(x))
+* Steigung (Hochpunkt HP1, Hp2, ... Tiefpunkt TP1, Tp2, ...)
+* Krümmung (Wendepunkt Wp1, Wp2, ...)
+* Stammfunktion (F(x))
+* Integral (∫)
 
 ## Zufällige Funktion
 Klicke auf 'zufällige Funktion'. Dann erscheint im Eingabefeld ein Funktion, die du dann übernehmen kannst.
@@ -46,6 +57,6 @@ Beispiele für unterschiedliche Funktionstypen:
 ***
 
 # Bisherige Unterstützung und zukünftiger Ausbau
-Bisher kann vor allem mit Polynomfunktionen (also vom Typ ax'n + bx'm + cx'2 + dx + e + ...) gerechnet werden. 
+Bisher kann _**nur mit Polynomfunktionen**_ (also vom Typ ax'n + bx'm + cx'2 + dx + e + ...) gerechnet werden. 
 
 In späteren Versionen sollen auch andere Funktionen wie Wurzel oder trigonometrische Funktionen berechnet werden können
