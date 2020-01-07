@@ -69,3 +69,6 @@ Einstellungen zu verschiedenen Funktionstypen:
 Bisher kann _**nur mit Polynomfunktionen**_ (also vom Typ ax'n + bx'm + cx'2 + dx + e + ...) gerechnet werden. 
 
 In späteren Versionen sollen auch andere Funktionen wie Wurzel oder trigonometrische Funktionen berechnet werden können
+
+
+Der Zufallsgenerator kann bisher nur Polynumfunktionen und trigonometrische Funktionen erstellen. Auch dieser soll noch ausgebaut werden.
