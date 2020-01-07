@@ -47,7 +47,7 @@ Bestandteile der Kurvendiskussion:
 ## Zufällige Funktion
 Klicke auf 'zufällige Funktion'. Dann erscheint im Eingabefeld ein Funktion, die du dann übernehmen kannst.
 
-Direkt neben dem Knopf ist ein weiterer Knopf mit dem du den Zufallsgenerator einstellen kannst. Du kannst die verschieden Funktionstypen, wie Polynomfunktion, Wurzelfunktion, Exponentialfunktion, ... mit dem Hacken zum Zufallsgenerator hinzufügen oder entfernen. Dazwischen findest du weitere Einstellungsmöglichkeiten zu den Funktionstypen. Da bisher nur Polynomfunktionen unterstützt werden sind bisher auch nur hier Einstellungen zu finden. Du kannst einstellen, das alle Nullstellen Ganzzahlen und somit einfach zu erraten sind und wie hoch bzw. tief diese Nullstellen sein dürfen. Darunter kannst du auswählen wie hoch der höchste Exponent sein soll.
+Direkt neben dem Knopf ist ein weiterer Knopf mit dem du den Zufallsgenerator einstellen kannst. Du kannst die verschieden Funktionstypen, wie Polynomfunktion, Wurzelfunktion, Exponentialfunktion, ... mit dem Hacken zum Zufallsgenerator hinzufügen oder entfernen. Dazwischen findest du weitere Einstellungsmöglichkeiten zu den Funktionstypen. 
 
 Beispiele für unterschiedliche Funktionstypen:
 * Polynomfunktion: x'3 + 3x'2 + 4x + 12
@@ -55,6 +55,13 @@ Beispiele für unterschiedliche Funktionstypen:
 * Exponentialfunktion: 5'x
 * Logarithmische Funktion: log(2,5x)
 * Trigonometrische Funktion: cos(x)
+
+Einstellungen zu verschiedenen Funktionstypen:
+* Polynumfunktion: Du kannst einstellen, das alle Nullstellen Ganzzahlen und somit einfach zu erraten sind und wie hoch bzw. tief diese Nullstellen sein dürfen. Darunter kannst du auswählen wie hoch der höchste Exponent sein soll.
+* Wurzelfunktion: coming soon
+* Exponentialfunktion: coming soon
+* Logarithmische: coming soon
+* Trigonometrische Funktion: Wähle aus welche trigonometrische Funktion erstellt werden soll oder wähle ganz rechts, dass eine zufällige erstellt wird. Darunter kannst du Streckungen und Verschiebungen in die verschiedenen Richtungen aktivieren oder deaktivieren
 
 ***
 
