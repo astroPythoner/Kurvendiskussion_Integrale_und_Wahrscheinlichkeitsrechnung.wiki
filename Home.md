@@ -60,8 +60,8 @@ Einstellungen zu verschiedenen Funktionstypen:
 * Polynumfunktion: Du kannst einstellen, das alle Nullstellen Ganzzahlen und somit einfach zu erraten sind und wie hoch bzw. tief diese Nullstellen sein dürfen. Darunter kannst du auswählen wie hoch der höchste Exponent sein soll.
 * Wurzelfunktion: coming soon
 * Exponentialfunktion: coming soon
-* Logarithmische: coming soon
-* Trigonometrische Funktion: Wähle aus welche trigonometrische Funktion erstellt werden soll oder wähle ganz rechts, dass eine zufällige erstellt wird. Darunter kannst du Streckungen und Verschiebungen in die verschiedenen Richtungen aktivieren oder deaktivieren
+* Logarithmische: Wähle ob ein natürlicher Logarithmus, ein 10 Logarithmus oder ein Logarithmus mit beliebiger Basis erstellt werden soll. Darunter kannst du wählen ob fallende (gespiegelte) Logarithmusfunktionen durch negative Vorfaktoren oder Basis zwischen 0 und 1 erstellt werden sollen, oder gar keine Spiegelung gemacht werden soll. Zudem kannst du Verschiebungen in x und y Richtung aktivieren oder deaktivieren.
+* Trigonometrische Funktion: Wähle aus, welche trigonometrische Funktion erstellt werden soll oder wähle ganz rechts, dass eine zufällige erstellt wird. Darunter kannst du Streckungen und Verschiebungen in die verschiedenen Richtungen aktivieren oder deaktivieren.
 
 ***
 
