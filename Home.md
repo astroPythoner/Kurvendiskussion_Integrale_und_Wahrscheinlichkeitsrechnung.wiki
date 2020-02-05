@@ -8,6 +8,7 @@ python3 Main_Frame.py
 # Notwendige Bibliotheken
 - Tkinter
 - matplotlib
+- sympy
 
 ***
 
