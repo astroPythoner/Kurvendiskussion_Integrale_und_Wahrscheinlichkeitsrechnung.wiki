@@ -58,7 +58,7 @@ Beispiele für unterschiedliche Funktionstypen:
 
 Einstellungen zu verschiedenen Funktionstypen:
 * Polynumfunktion: Du kannst einstellen, das alle Nullstellen Ganzzahlen und somit einfach zu erraten sind und wie hoch bzw. tief diese Nullstellen sein dürfen. Darunter kannst du auswählen wie hoch der höchste Exponent sein soll.
-* Wurzelfunktion: coming soon
+* Wurzelfunktion: Erstellt immer eine Quadratwurzel. Du kannst auswählen, ob die Streckung verändert werden soll und ob die Funktion in X und Y Richtung verschoben sein soll.
 * Exponentialfunktion: coming soon
 * Logarithmische: Wähle ob ein natürlicher Logarithmus, ein 10 Logarithmus oder ein Logarithmus mit beliebiger Basis erstellt werden soll. Darunter kannst du wählen ob fallende (gespiegelte) Logarithmusfunktionen durch negative Vorfaktoren oder Basis zwischen 0 und 1 erstellt werden sollen, oder gar keine Spiegelung gemacht werden soll. Zudem kannst du Verschiebungen in x und y Richtung aktivieren oder deaktivieren.
 * Trigonometrische Funktion: Wähle aus, welche trigonometrische Funktion erstellt werden soll oder wähle ganz rechts, dass eine zufällige erstellt wird. Darunter kannst du Streckungen und Verschiebungen in die verschiedenen Richtungen aktivieren oder deaktivieren.
@@ -68,7 +68,7 @@ Einstellungen zu verschiedenen Funktionstypen:
 # Bisherige Unterstützung und zukünftiger Ausbau
 Bisher kann _**nur mit Polynomfunktionen**_ (also vom Typ ax'n + bx'm + cx'2 + dx + e + ...) gerechnet werden. 
 
-In späteren Versionen sollen auch andere Funktionen wie Wurzel oder trigonometrische Funktionen berechnet werden können
+In späteren Versionen sollen auch andere Funktionen wie Wurzel oder trigonometrische Funktionen berechnet werden können.
 
 
-Der Zufallsgenerator kann bisher nur Polynumfunktionen und trigonometrische Funktionen erstellen. Auch dieser soll noch ausgebaut werden.
+Der Zufallsgenerator kann bisher keine Exponentialfunktionen erstellen. Auch dieser soll noch ausgebaut werden.
