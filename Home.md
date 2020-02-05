@@ -12,22 +12,22 @@ python3 Main_Frame.py
 ***
 
 # Funktionsweise
-## Eingene Funktion
+## Eigene Funktion
 Gebe oben in das Eingabefeld eine Funktion ein.
 
 Hochzahlen werden dabei mit einem ' geschrieben. Kommazahlen werden mit einem Punkt geschrieben. Auch Konstanten wie pi oder e können benutz werden. sin, cos, tan, ... Funktionen sind auch möglich. Für Logarithmen schreibe log(wert,basis) oder den ln() oder den Zehnerlogarithmus log10().
 
 Beispielfunktionen:
 * 5x'2 + 3x + 7
-* 2*sin(x-3)
+* 2*sin(x-3) + 4
 * arcsin(2*x)
 * 1.5x + pi/2
 * e'x -5
-* log(10,2) + ln(x) + log10(pi)
+* 3*log(10(x-5),2) + 3
 
 Klicke dann auf übernehmen.
 Ist die Funktion fehlerhaft, also sind zum Beispiel nicht alle Klammern geschlossen oder ähnliches, steht das oben rechts.
-Ansonsten kannst du dir jetzt die Funktion als Graph anschauen. Verschiebe dazu die beiden Regler.
+Wenn die Funktion passt kannst du dir jetzt die Funktion im Graph anschauen. Verschiebe dazu die beiden Regler.
 
 Mit Klicken auf die einzelnen Menüpunkte kannst du die Rechnungen zu den jeweiligen Themen sehen.
 
@@ -51,10 +51,10 @@ Direkt neben dem Knopf ist ein weiterer Knopf mit dem du den Zufallsgenerator ei
 
 Beispiele für unterschiedliche Funktionstypen:
 * Polynomfunktion: x'3 + 3x'2 + 4x + 12
-* Wurzelfunktion: 3 * x'(1/3)
+* Wurzelfunktion: 3 * (x-5)'(1/2) + 4
 * Exponentialfunktion: 5'x
-* Logarithmische Funktion: log(2,5x)
-* Trigonometrische Funktion: cos(x)
+* Logarithmische Funktion: 3.5 * log(2(x-4),5) - 1.7
+* Trigonometrische Funktion: 4 * cos(3(x+7)) + 4.5
 
 Einstellungen zu verschiedenen Funktionstypen:
 * Polynumfunktion: Du kannst einstellen, das alle Nullstellen Ganzzahlen und somit einfach zu erraten sind und wie hoch bzw. tief diese Nullstellen sein dürfen. Darunter kannst du auswählen wie hoch der höchste Exponent sein soll.
