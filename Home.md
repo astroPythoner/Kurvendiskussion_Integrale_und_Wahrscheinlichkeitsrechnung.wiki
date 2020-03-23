@@ -58,7 +58,7 @@ Rechts neben dem Regler findest du eine Play- und Stoptaste, mit der du den Para
 
 Dazu findest du auch noch Einstellungen, wenn du auf dem Knopf recht daneben drückst. In dem Fenster, dass sich öffnet, kannst du mit den Reglern einstellen wie hoch bzw. tief der Parameter maximal sein darf. Darunter kannst du einstellen, mit welcher Schrittweite der Parameter hochgezählt werden soll und darunter mit welcher Geschwindigkeit.
 
-## Zweite Funktion (für Differentialfunktion und Fläche zwischen Graphen)
+## Zweite Funktion (für Differentialgleichung und Fläche zwischen Graphen)
 Gebe in das zweite Eingabefeld (unter dem Parameter) eine zweite Funktion ein und drücke übernehmen. Jetzt erscheint auch die zweite Funktion im Graph. Im Bereich 'Sonstiges' findest du die Rechnungen zur Differentialfunktion und die Berechnung der Schnittstellen beider Funktionen. Im Bereich 'Integral' kannst du das Häkchen bei 'Fläche zwischen Funktionen berechnen' setzen. Dann wird wie der Name schon sagt die Fläche zwischen den Funktionen berechnet.
 
 ## Zufällige Funktion
