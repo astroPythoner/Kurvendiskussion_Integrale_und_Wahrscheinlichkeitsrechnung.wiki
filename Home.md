@@ -44,7 +44,7 @@ Bestandteile der Kurvendiskussion:
 * Steigung (Hochpunkt HP1, Hp2, ... Tiefpunkt TP1, Tp2, ...)
 * Krümmung (Wendepunkt Wp1, Wp2, ...)
 * Stammfunktion (F(x))
-* Integral (∫) / Mittelwert / Rotationsvolumen
+* Integral (∫) / Mittelwert / Volumen des Rotationskörpers
 
 ## Parameter
 Verwende in deiner Funktion den Parameter 'k'. Schreibe also z.B.
