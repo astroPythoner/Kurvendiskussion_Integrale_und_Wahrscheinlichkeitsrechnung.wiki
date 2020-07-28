@@ -83,6 +83,14 @@ Einstellungen zu verschiedenen Funktionstypen:
 * Logarithmische: Wähle ob ein natürlicher Logarithmus, ein 10 Logarithmus oder ein Logarithmus mit beliebiger Basis erstellt werden soll. Darunter kannst du wählen ob fallende (gespiegelte) Logarithmusfunktionen durch negative Vorfaktoren oder Basis zwischen 0 und 1 erstellt werden sollen, oder gar keine Spiegelung gemacht werden soll. Zudem kannst du Verschiebungen in x und y Richtung aktivieren oder deaktivieren.
 * Trigonometrische Funktion: Wähle aus, welche trigonometrische Funktion erstellt werden soll oder wähle ganz rechts, dass eine zufällige erstellt wird. Darunter kannst du Streckungen und Verschiebungen in die verschiedenen Richtungen aktivieren oder deaktivieren.
 
+### Exportieren
+
+Sowohl die gesamte Rechnung als auch der gezeichnete Graph können exportiert werden.
+
+Für das exportieren des Graphens klicke direkt unter dem Bild auf den Knopf 'Bild exportieren'. Gebe einen Dateinamen ein und warte einen Moment, schon ist das Bild exportiert.
+
+Um die Rechnung als pdf zu exportieren, klicke im oberen Menu den Knopf 'Rechnung als pdf speichern'. Wähle in dem geöffneten Fenster, welche Teile der Kurvendiskussion in das pdf übernommen werden sollen und welche nicht. Klicke auf erstellen und gebe einen Dateinamen für das pdf ein. Warte eine Zeit lang, bis das Infofenster verschwindet und schon ist das pdf erstellt worden.
+
 ## Wahrscheinlichkeitsrechnung
 ### Werte Eingeben
 Im oberen Teil des Fenster kannst du auswählen wie viele Durchgänge und Möglichkeiten es bei deiner Berechnung geben soll.
@@ -98,6 +106,6 @@ Zur Berechnung stehen 2 Tabs zur Verfügung:
 ***
 
 # Bisherige Unterstützung und zukünftiger Ausbau
-Bisher kann können nur Polynom-, Trigonometrische- und Wurzelfunktionen mit Rechenweg gerechnet werden. Bei anderen Funktionen wird einfach die Lösung hingeschrieben. Geplant ist die Unterstützung von logarithmischen und Exponentialfunktionen
+Bisher kann können nur Polynom-, Trigonometrische-, logarithmische- und Wurzelfunktionen mit Rechenweg gerechnet werden. Bei anderen Funktionen wird einfach die Lösung hingeschrieben. Geplant ist die Unterstützung von Exponentialfunktionen
 
 Der Zufallsgenerator kann bisher keine Exponentialfunktionen erstellen. Auch dieser soll noch ausgebaut werden.
